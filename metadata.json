@@ -1,0 +1,8 @@
+{
+  "name": "Di Sản Số — Heritage Digital",
+  "description": "Nền tảng tương tác Di sản Văn hóa Việt Nam: Bản đồ di tích Việt Nam, Kho mã QR mở hồ sơ & Audio Guide, Danh mục Bắc - Nam và Mini-game Ghép tranh - Giải đố.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
